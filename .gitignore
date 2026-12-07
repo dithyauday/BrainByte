@@ -1,0 +1,18 @@
+# Compiled output
+bin/
+
+# Runtime database
+quizgame.db
+
+# Test / temporary output
+test_out.txt
+test_out2.txt
+test_err.txt
+test_err2.txt
+
+# IDE / OS files
+.vscode/
+.idea/
+*.iml
+Thumbs.db
+.DS_Store
